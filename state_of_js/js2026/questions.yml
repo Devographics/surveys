@@ -942,6 +942,7 @@
           yearAdded: 2025
         - id: na
 
+    # TODO 2027: merge with runtimes question?
     - id: edge_runtimes
       template: multipleWithOtherSentiment
       yearAdded: 2022
@@ -1580,6 +1581,7 @@
 
     - id: podcasts
       template: multipleWithOther
+      disableRegexMatching: true
       # template: textList
       matchTags: [podcasts, people, video_creators, sites]
       options:
@@ -1624,6 +1626,7 @@
     - id: video_creators
       # template: multipleWithOther
       template: textList
+      disableRegexMatching: true
       matchTags: [video_creators, youtube, courses, people, sites, newsletters]
       disallowedTokenIds: [youtube]
       # options:
@@ -1664,6 +1667,7 @@
     #     - id: vite
     - id: people
       template: textList
+      disableRegexMatching: true
       # template: multipleWithOther
       order: random
       matchTags: [video_creators, youtube, courses, people, sites, newsletters]

@@ -844,16 +844,19 @@
     #   matchTags: [courses, people, youtube, sites, newsletters, socialmedia]
 
     - id: podcasts
+      disableRegexMatching: true
       template: textList
       matchTags: [podcasts, people, video_creators, sites]
 
     - id: video_creators
+      disableRegexMatching: true
       template: textList
       matchTags: [video_creators, youtube, courses, people, sites, newsletters]
       disallowedTokenIds: [youtube]
 
     - id: people
       template: textList
+      disableRegexMatching: true
       matchTags:
         [
           video_creators,
